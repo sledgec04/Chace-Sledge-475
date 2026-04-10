@@ -1,0 +1,2 @@
+best_epoch_by_valid_loss,best_valid_loss,train_loss_at_best,valid_hasqi_at_best,valid_haspi_at_best,pearson_hasqi_at_best,pearson_haspi_at_best,latest_epoch,latest_valid_loss,latest_pearson_hasqi,latest_pearson_haspi
+111,0.2096885,0.01326492,0.04646129,0.1632272,0.9218172,0.8766148,121,0.2100507,0.9226547,0.8754751

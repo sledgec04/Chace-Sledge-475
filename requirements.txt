@@ -1,0 +1,8 @@
+# Label filling (HASQI/HASPI via pyclarity) + HASA-Net training deps
+numpy>=1.20
+pandas>=1.3
+soundfile>=0.12
+librosa>=0.9
+torch>=1.10
+pyclarity>=0.4
+tqdm>=4.60

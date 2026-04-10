@@ -1,0 +1,17 @@
+LibriSpeech/
+Noisex92_16k/
+Test_Sets_Real/
+LibriSpeech_Normalized/
+data_processed/
+*.wav
+*.npy
+*.pth
+__pycache__/
+*.pyc
+.DS_Store
+.mplcache/
+train_list.csv
+val_list.csv
+inference_list.csv
+inference_list.errors.log
+
